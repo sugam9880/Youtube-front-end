@@ -1,10 +1,8 @@
 import { useEffect, useState } from "react";
 import { Outlet, useLocation } from "react-router-dom";
 import Toaster from "../Toaster/toaster";
-import Header from "../Header/header";
-import Sidebar from "../SideBar/sidebar";
-// import Header from "../Header/Header.jsx"
-// import Footer from "../Footer/footer";
+import Header from "../Header/header.jsx";
+import Sidebar from "../SideBar/Sidebar.jsx";
 
 export default function AppLayout() {
   const { pathname } = useLocation();
