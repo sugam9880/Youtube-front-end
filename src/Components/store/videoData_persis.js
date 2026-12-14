@@ -1,5 +1,5 @@
 import { create } from "zustand";
-import { persist } from "Zustand/middleware";
+import { persist } from "zustand/middleware";
 
 // export const useVideoStore = create(
 //   persist((set) => ({
