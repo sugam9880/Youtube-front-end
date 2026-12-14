@@ -1,11 +1,12 @@
 // import FileUploadWithValidation from "./Components/fileUploader/fileuploader";
 import { Routes, Route } from "react-router-dom";
-import Home from "./Components/Home/Home.jsx";
+import Home from "./Components/Home/home.jsx";
 import AppLayout from "./Components/Layout/AppLayout.jsx";
-import Login from "./Components/Login/Login.jsx";
+import Login from "./Components/Login/login.jsx";
 import SignUp from "./Components/Signup/SignUp.jsx";
 import Loading from "./Components/Loading/loading.jsx";
-import Success from "../../frotntend/src/Components/SignUp.jsx/success.jsx";
+// import Success from "../../frotntend/src/Components/SignUp.jsx/success.jsx";
+import Success from "./Components/SuccessMessage/success.jsx";
 import Subscription from "./Components/Subscription/Subscription.jsx";
 import Mychannel from "./Components/MyChannel/MyChannel.jsx";
 import History from "./Components/History/History.jsx";
