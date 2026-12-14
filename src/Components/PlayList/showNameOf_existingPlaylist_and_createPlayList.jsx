@@ -20,7 +20,8 @@ export default function ShowNameOf_existingPlaylist_and_createPlayList() {
   console.log(videoData);
 
   const getallplaylist =
-    "http://localhost:8000/api/v1/playlist/PlayList/getAllPlayList";
+    // "http://localhost:8000/api/v1/playlist/PlayList/getAllPlayList";
+    "https://you-tube-backend-ufwy.onrender.com/api/v1/playlist/PlayList/getAllPlayList";
   const {
     data: playListData,
     isPending: playListPending,
@@ -37,7 +38,8 @@ export default function ShowNameOf_existingPlaylist_and_createPlayList() {
   const addToPlayListMutation = useMutation({
     mutationFn: (playListId) =>
       fetchWithAuth(
-        `http://localhost:8000/api/v1/playlist/PlayList/addToPlayList/${playListId}/${videoData._id}`,
+        // `http://localhost:8000/api/v1/playlist/PlayList/addToPlayList/${playListId}/${videoData._id}`,
+        `https://you-tube-backend-ufwy.onrender.com/api/v1/playlist/PlayList/addToPlayList/${playListId}/${videoData._id}`,
         options,
       ),
     onSuccess: (data, playListId) => {

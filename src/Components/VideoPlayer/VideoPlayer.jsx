@@ -61,7 +61,8 @@ function VideoPlayer() {
     queryKey: ["likeStatus", video._id],
     queryFn: () =>
       fetchWithAuth(
-        `http://localhost:8000/api/v1/like/likeStatus/${video._id}`,
+        // `http://localhost:8000/api/v1/like/likeStatus/${video._id}`,
+        `https://you-tube-backend-ufwy.onrender.com/api/v1/like/likeStatus/${video._id}`,
       ),
   });
   console.log("like status data", data);
@@ -74,7 +75,8 @@ function VideoPlayer() {
     queryKey: ["subscribeStatus"],
     queryFn: () =>
       fetchWithAuth(
-        `http://localhost:8000/api/v1/subscription/subscribeStatus_/${video?.owner?._id}/and/count`,
+        // `http://localhost:8000/api/v1/subscription/subscribeStatus_/${video?.owner?._id}/and/count`,
+        `https://you-tube-backend-ufwy.onrender.com/api/v1/subscription/subscribeStatus_/${video?.owner?._id}/and/count`,
         {
           method: "GET",
           credentials: "include",
@@ -90,7 +92,8 @@ function VideoPlayer() {
   const handlelike = async () => {
     try {
       const response = await fetchWithAuth(
-        `http://localhost:8000/api/v1/like/liked/${video._id}`,
+        // `http://localhost:8000/api/v1/like/liked/${video._id}`,
+        `https://you-tube-backend-ufwy.onrender.com/api/v1/like/liked/${video._id}`,
         {
           method: "POST",
         },
@@ -107,7 +110,8 @@ function VideoPlayer() {
   const handleDislike = async () => {
     try {
       const response = await fetchWithAuth(
-        `http://localhost:8000/api/v1/like/disliked/${video._id}`,
+        // `http://localhost:8000/api/v1/like/disliked/${video._id}`,
+        `https://you-tube-backend-ufwy.onrender.com/api/v1/like/disliked/${video._id}`,
         {
           method: "DELETE",
         },
@@ -152,7 +156,8 @@ function VideoPlayer() {
   const subscribeMutation = useMutation({
     mutationFn: (channelId) =>
       fetchWithAuth(
-        `http://localhost:8000/api/v1/subscription/userSubscribe/${channelId}`,
+        // `http://localhost:8000/api/v1/subscription/userSubscribe/${channelId}`,
+        `https://you-tube-backend-ufwy.onrender.com/api/v1/subscription/userSubscribe/${channelId}`,
         options,
       ),
     onMutate: () => {
@@ -167,7 +172,8 @@ function VideoPlayer() {
   const UnsubscribeMutation = useMutation({
     mutationFn: (channelId) =>
       fetchWithAuth(
-        `http://localhost:8000/api/v1/subscription/userUnsubscribe/${channelId}`,
+        // `http://localhost:8000/api/v1/subscription/userUnsubscribe/${channelId}`,
+        `https://you-tube-backend-ufwy.onrender.com/api/v1/subscription/userUnsubscribe/${channelId}`,
         {
           method: "DELETE",
         },
@@ -192,7 +198,8 @@ function VideoPlayer() {
     queryKey: ["commentData", video._id],
     queryFn: () =>
       FETCH(
-        `http://localhost:8000/api/v1/comment/Allcomment/comment/${video._id}`,
+        // `http://localhost:8000/api/v1/comment/Allcomment/comment/${video._id}`,
+        `https://you-tube-backend-ufwy.onrender.com/api/v1/comment/Allcomment/comment/${video._id}`,
       ),
   });
   if (commentDataPending) {

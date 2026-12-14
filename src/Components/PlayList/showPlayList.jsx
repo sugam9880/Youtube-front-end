@@ -28,7 +28,8 @@ export default function ShowPlayList() {
   const removeMutation = useMutation({
     mutationFn: ({ videoId }) =>
       fetchWithAuth(
-        `http://localhost:8000/api/v1/playlist/PlayList/removeFromPlayList/${videoId}/${playListId}`,
+        // `http://localhost:8000/api/v1/playlist/PlayList/removeFromPlayList/${videoId}/${playListId}`,
+        `https://you-tube-backend-ufwy.onrender.com/api/v1/playlist/PlayList/removeFromPlayList/${videoId}/${playListId}`,
         {
           method: "PATCH",
         },
@@ -45,7 +46,8 @@ export default function ShowPlayList() {
     },
   });
 
-  const getvideos = `http://localhost:8000/api/v1/playlist/PlayList/getPlayListvideos/${playListId}`;
+  // const getvideos = `http://localhost:8000/api/v1/playlist/PlayList/getPlayListvideos/${playListId}`;
+  const getvideos = `https://you-tube-backend-ufwy.onrender.com/api/v1/playlist/PlayList/getPlayListvideos/${playListId}`;
 
   const { data, isPending, isError, error } = useQuery({
     queryKey: ["playListVideos", playListId],

@@ -8,7 +8,8 @@ export default function Comment({ comment, setComment, videoId, comments }) {
   const commentMutation = useMutation({
     mutationFn: async () => {
       const response = await fetchWithAuth(
-        `http://localhost:8000/api/v1/comment/addingcomment/comment/${videoId}`,
+        // `http://localhost:8000/api/v1/comment/addingcomment/comment/${videoId}`,
+        `https://you-tube-backend-ufwy.onrender.com/api/v1/comment/addingcomment/comment/${videoId}`,
         {
           method: "POST",
           headers: {

@@ -40,7 +40,8 @@ export default function MyPlayList() {
   } = useForm();
 
   const createPlaylistUrl =
-    "http://localhost:8000/api/v1/playlist/PlayList/createPlayList";
+    // "http://localhost:8000/api/v1/playlist/PlayList/createPlayList";
+    "https://you-tube-backend-ufwy.onrender.com/api/v1/playlist/PlayList/createPlayList";
 
   const createPlayListMutation = useMutation({
     mutationFn: (playListInfo) => {
@@ -86,7 +87,8 @@ export default function MyPlayList() {
   const deleteMutation = useMutation({
     mutationFn: ({ playListId }) =>
       fetchWithAuth(
-        `http://localhost:8000/api/v1/playlist/PlayList/deletePlayList/${playListId}`,
+        // `http://localhost:8000/api/v1/playlist/PlayList/deletePlayList/${playListId}`,
+        `https://you-tube-backend-ufwy.onrender.com/api/v1/playlist/PlayList/deletePlayList/${playListId}`,
         {
           method: "DELETE",
         },
@@ -103,7 +105,8 @@ export default function MyPlayList() {
   });
 
   const getallplaylist =
-    "http://localhost:8000/api/v1/playlist/PlayList/getAllPlayList";
+    // "http://localhost:8000/api/v1/playlist/PlayList/getAllPlayList";
+    "https://you-tube-backend-ufwy.onrender.com/api/v1/playlist/PlayList/getAllPlayList";
 
   const { data, isPending, isError, error } = useQuery({
     queryKey: ["allPlayLists"],

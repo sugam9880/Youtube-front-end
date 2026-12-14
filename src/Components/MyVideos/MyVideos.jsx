@@ -26,7 +26,8 @@ export default function MyVidoes() {
   const videoDeleteMutation = useMutation({
     mutationFn: async (videoId) => {
       const response = await fetch(
-        `http://localhost:8000/api/v1/video/deletevideo/${videoId}`,
+        // `http://localhost:8000/api/v1/video/deletevideo/${videoId}`,
+        `https://you-tube-backend-ufwy.onrender.com/api/v1/video/deletevideo/${videoId}`,
         {
           method: "DELETE",
           credentials: "include",

@@ -35,7 +35,8 @@ export default function History() {
   const removeVideoMutation = useMutation({
     mutationFn: ({ ownerId, videoId }) =>
       fetchWithAuth(
-        `http://localhost:8000/api/v1/users/removeVideo/${ownerId}`,
+        // `http://localhost:8000/api/v1/users/removeVideo/${ownerId}`,
+        `https://you-tube-backend-ufwy.onrender.com/api/v1/users/removeVideo/${ownerId}`,
         {
           method: "PATCH",
           headers: {

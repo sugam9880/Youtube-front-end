@@ -35,7 +35,8 @@ export default function Mychannel() {
   const deleteVideo = useMutation({
     mutationFn: ({ videoId }) =>
       fetchWithAuth(
-        `http://localhost:8000/api/v1/video/deletevideo/${videoId}`,
+        // `http://localhost:8000/api/v1/video/deletevideo/${videoId}`,
+        `https://you-tube-backend-ufwy.onrender.com/api/v1/video/deletevideo/${videoId}`,
         {
           method: "DELETE",
         },
@@ -46,7 +47,8 @@ export default function Mychannel() {
     },
   });
   const channelFetch = userName
-    ? `http://localhost:8000/api/v1/users/channel/${username}`
+    ? // ? `http://localhost:8000/api/v1/users/channel/${username}`
+      `https://you-tube-backend-ufwy.onrender.com/api/v1/users/channel/${username}`
     : import.meta.env.VITE_FETCH_USER_URL; //// . env variables
   const {
     data: channelData,

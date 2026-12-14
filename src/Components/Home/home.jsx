@@ -27,7 +27,8 @@ export default function Home() {
   const updateViewMutation = useMutation({
     mutationFn: async (videoId) => {
       const responseforViews = await fetch(
-        `http://localhost:8000/api/v1/video/updateView/${videoId}`,
+        // `http://localhost:8000/api/v1/video/updateView/${videoId}`,
+        `https://you-tube-backend-ufwy.onrender.com/api/v1/video/updateView/${videoId}`,
         {
           method: "PATCH",
           headers: {
@@ -39,7 +40,8 @@ export default function Home() {
         throw new Error("something went wrong", responseforViews.status);
       }
       const responseforWatchHistory = await fetch(
-        `http://localhost:8000/api/v1/video/updateHistory/${videoId}`,
+        // `http://localhost:8000/api/v1/video/updateHistory/${videoId}`,
+        `https://you-tube-backend-ufwy.onrender.com/api/v1/video/updateHistory/${videoId}`,
         {
           method: "PATCH",
           headers: {
